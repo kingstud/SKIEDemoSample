@@ -34,3 +34,10 @@ Very simple screen with a `Flow` backing the UI. Demonstrates the basics of SKIE
 ### Solo Chat
 
 A mock chat application. Shows suspend functions and `StateFlow` being used from Swift.
+
+### How to run
+
+```shell
+./gradlew :shared:generateDummyFramework
+cd ios && pod install
+```

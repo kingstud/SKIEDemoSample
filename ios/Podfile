@@ -1,6 +1,6 @@
 use_frameworks!
 
-platform :ios, '14'
+platform :ios, '18'
 
 install! 'cocoapods', :deterministic_uuids => false
 
